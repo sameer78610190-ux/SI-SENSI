@@ -1,0 +1,6 @@
+{
+  "name": "FF Pro Sens & HUD Hub",
+  "description": "Premium Dark Neon Gaming UI app for FF sensitivity settings, HUD layouts, and community-shared configurations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
